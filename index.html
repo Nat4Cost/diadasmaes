@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dia das Mães 💖</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="blur blur1"></div>
+<div class="blur blur2"></div>
+
+
+<header class="hero">
+
+    <div class="overlay"></div>
+
+    <nav>
+        <h2>Para Minha Mãe 🌷</h2>
+
+        <ul>
+            <li><a href="#mensagem">Mensagem</a></li>
+            <li><a href="#memorias">Memórias</a></li>
+            <li><a href="#amor">Amor</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-content">
+
+      <span class="mini-title">
+        Feliz Dia das Mães
+      </span>
+
+        <h1>
+            O seu amor é a parte mais bonita da minha vida...
+        </h1>
+
+        <p>
+            Hoje celebro cada abraço, cada cuidado,
+            cada conselho e cada instante em que você
+            transformou minha vida com amor.
+        </p>
+
+        <a href="#mensagem" class="btn">
+            Ler homenagem
+        </a>
+
+    </div>
+
+</header>
+
+<section class="mensagem" id="mensagem">
+
+    <div class="section-title">
+        <span>Com carinho</span>
+        <h2>Uma mensagem especial</h2>
+    </div>
+
+    <div class="texto-card">
+
+        <p>
+            Mãe, existem pessoas especiais no mundo,
+            mas nenhuma se compara a você.
+        </p>
+
+        <p>
+            Seu amor sempre foi abrigo nos dias difíceis,
+            luz nos momentos escuros e alegria nos dias felizes.
+            Você transformou pequenos momentos em memórias eternas.
+        </p>
+
+        <p>
+            Obrigado por nunca desistir,
+            por sempre cuidar,
+            por amar de uma forma tão pura e verdadeira.
+        </p>
+
+        <p class="assinatura">
+            Com todo meu amor 💖
+        </p>
+
+    </div>
+
+</section>
+
+<section class="galeria" id="memorias">
+
+    <div class="section-title">
+        <span>Lembranças</span>
+        <h2>Desde do começo...</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="pexels-photo-7282398.jpg" alt="Foto especial">
+
+            <div class="card-text">
+                <h3>Nascimento</h3>
+                <p>
+                    Você sempre fala que eu era a maior bebê do hospital.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="pexels-photo-6779814.jpg" alt="Foto especial">
+
+            <div class="card-text">
+                <h3>Infância</h3>
+                <p>
+                    Sempre que tinha um silêncio, tinha uma bagunça.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="mae.png" alt="Foto especial">
+
+            <div class="card-text">
+                <h3>Adolescência</h3>
+                <p>
+                    Os puxões de orelha fez efeito.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="frase" id="amor">
+
+    <div class="frase-box">
+
+        <h2>
+            "O seu amor faz minha vida ser mais leve, sou grata por cada risada e momento que tenho ao seu lado..."
+        </h2>
+
+        <span>— Obrigado por tudo 🌸</span>
+
+    </div>
+
+</section>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+
+        heart.classList.add("heart");
+        heart.innerHTML = "❤";
+
+        // posição horizontal aleatória
+        heart.style.left = Math.random() * 100 + "vw";
+
+        // tamanho aleatório
+        heart.style.fontSize = (10 + Math.random() * 30) + "px";
+
+        // duração da queda
+        heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+        document.body.appendChild(heart);
+
+        // remove depois da animação
+        setTimeout(() => {
+            heart.remove();
+        }, 8000);
+    }
+
+    // cria vários corações continuamente
+    setInterval(createHeart, 300);
+</script>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6h_jz9ycPKM?si=kX2_BqagPIwVbCKI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+<footer>
+
+    <p>
+        Feito com amor para a mulher mais importante da minha vida 💕
+    </p>
+
+</footer>
+
+</body>
+
+</html>
